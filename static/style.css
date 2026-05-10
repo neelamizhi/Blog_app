@@ -1,0 +1,123 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: sans-serif;
+    background: #f0f2f5;
+    color: #333;
+}
+
+nav {
+    background: #4f46e5;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a, nav span {
+    color: white;
+    text-decoration: none;
+    margin-left: 16px;
+    font-size: 0.95rem;
+}
+
+nav .logo {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-left: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 16px;
+}
+
+.flash {
+    background: #4f46e5;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.card h2 a {
+    color: #4f46e5;
+    text-decoration: none;
+}
+
+.meta {
+    color: #888;
+    font-size: 0.85rem;
+    margin: 8px 0;
+}
+
+.content {
+    margin: 16px 0;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 16px;
+    background: #4f46e5;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    margin-top: 12px;
+}
+
+.btn-danger { background: #ef4444; margin-left: 8px; }
+
+.form-container {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.form-container h1 { margin-bottom: 20px; }
+
+.form-container input,
+.form-container textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    margin-bottom: 12px;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 12px;
+    background: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.form-container button:hover { background: #4338ca; }
+
+.form-container p {
+    margin-top: 16px;
+    text-align: center;
+    color: #666;
+}
+
+.form-container a { color: #4f46e5; }
+
+.actions { margin-top: 16px; }
+
+h1 { margin-bottom: 20px; color: #333; }
